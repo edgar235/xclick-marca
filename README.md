@@ -6,8 +6,9 @@ onde o cliente precisa buscar a imagem por um endereco publico.
 - `xclick-lockup.png` — lockup para fundo claro, 400x104, fundo transparente
 - `xclick-lockup.svg` — o mesmo lockup em vetor
 
-Cor da holding: **Grafite `#12100E`** (martelo do Edgard em 17/12/2026, depois do Rubi).
-O Rubi `#CF1021` foi martelo mais cedo no mesmo dia e esta **revogado** para a holding.
+Cor da holding: **Grafite frio `#1E2630`** (martelo do Edgard em 17/12/2026).
+O Rubi `#CF1021` e o carvao chapado `#12100E` foram marteladas anteriores do mesmo dia
+e estao **revogados** para a holding.
 
 O laranja `#F86002` e do **XClick Ads**, nao da holding.
 
@@ -67,3 +68,26 @@ Use sempre os arquivos **`-v4`**:
 - `xclick-lockup-escuro-v4.png` / `.svg` — fundo escuro, `#F7F2EC`
 
 Os `-v3`, `-v2` e os sem sufixo ficam como historico e **nao devem ser usados**.
+
+## Correcao de 17/12/2026, a ultima — grafite FRIO, nao preto chapado
+
+O `#12100E` da versao v4 e carvao quase puro. Visto em tamanho real na assinatura,
+ficou chapado e sem respiracao. O Edgard recusou: *"ficou muito preto, ficou esquisito"*.
+
+A cor definitiva da holding e **Grafite frio `#1E2630`**: um preto com tom, puxando
+para o azul, visivelmente nao-preto, e que nao perde peso a 170 px.
+
+**Por que frio, e nao quente (o espresso `#2A211C` era o segundo lugar):** o XClickAds
+e laranja `#F86002`, que e quente. Mae fria e filho quente se separam no olho antes de
+alguem ler o nome. Um preto quente ficaria na mesma familia de temperatura do filho.
+
+Use sempre os arquivos **`-v5`**:
+
+- `xclick-lockup-v5.png` / `.svg` — fundo claro, grafite frio `#1E2630`
+- `xclick-lockup-escuro-v5.png` / `.svg` — fundo escuro, `#F7F2EC`
+- `xclick-lockup-brilho-v5.png` / `.svg` — **so para tela**, gradiente `#3C4654` a `#151A22`
+
+O arquivo de brilho **nao e o logo oficial**: gradiente nao imprime em uma tinta so, nao
+vira carimbo, bordado nem serigrafia barata. Papel e aplicacao fisica usam o chapado.
+
+Os `-v4`, `-v3`, `-v2` e os sem sufixo ficam como historico e **nao devem ser usados**.
