@@ -6,7 +6,8 @@ onde o cliente precisa buscar a imagem por um endereco publico.
 - `xclick-lockup.png` — lockup para fundo claro, 400x104, fundo transparente
 - `xclick-lockup.svg` — o mesmo lockup em vetor
 
-Cor da holding: **Rubi `#CF1021`**. Tinta escura: `#12100E`.
+Cor da holding: **Grafite `#12100E`** (martelo do Edgard em 17/12/2026, depois do Rubi).
+O Rubi `#CF1021` foi martelo mais cedo no mesmo dia e esta **revogado** para a holding.
 
 O laranja `#F86002` e do **XClick Ads**, nao da holding.
 
@@ -40,3 +41,29 @@ Ajustado: o simbolo foi **escalado para 90%**, mantendo a proporcao.
 | centro vertical | — | alinhado com as maiusculas, 0 px de diferenca |
 
 Use sempre os arquivos **`-v3`**. Os `-v2` e os sem sufixo ficam como historico.
+
+## Martelo de 17/12/2026, no fim do dia — grafite, e o X maior
+
+Duas mudancas de uma vez, e as duas sao martelo do Edgard.
+
+**1. A cor.** A holding deixa de ter cor propria e passa a ser **neutra, grafite `#12100E`**.
+O motivo e de estrutura, nao de gosto: a XClick e holding, e embaixo dela vem a XClickAds
+(laranja `#F86002`) e ainda virao ID, Pay e Tracking, cada uma com a sua cor. Mae colorida
+disputa com filha colorida. Mae neutra emoldura todas. De quebra, imprime em uma tinta so e
+funciona em carimbo, bordado e serigrafia.
+
+**2. A proporcao, invertida.** Antes o simbolo era mais baixo que as letras. Agora ele manda.
+
+| | v3 | **v4** |
+|---|---|---|
+| simbolo | 72 x 68 | **102 x 92** |
+| maiusculas | 66-68 | 66-68 |
+| razao simbolo / maiuscula | 0,97x | **1,35x** |
+| centro vertical | alinhado | alinhado, 49,5 px nos seis blocos |
+
+Use sempre os arquivos **`-v4`**:
+
+- `xclick-lockup-v4.png` / `.svg` — fundo claro, grafite `#12100E`
+- `xclick-lockup-escuro-v4.png` / `.svg` — fundo escuro, `#F7F2EC`
+
+Os `-v3`, `-v2` e os sem sufixo ficam como historico e **nao devem ser usados**.
