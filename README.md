@@ -91,3 +91,26 @@ O arquivo de brilho **nao e o logo oficial**: gradiente nao imprime em uma tinta
 vira carimbo, bordado nem serigrafia barata. Papel e aplicacao fisica usam o chapado.
 
 Os `-v4`, `-v3`, `-v2` e os sem sufixo ficam como historico e **nao devem ser usados**.
+
+## Martelo de 18/12/2026 — os quatro chevrons
+
+O Edgard bateu o martelo: o simbolo da holding e o **ladrilho de quatro chevrons**, o mesmo
+que o XClick Ads usa, so que em grafite. Ate a v5 os arquivos traziam um **X de tracos
+retos, redesenhado a mao**, que nunca foi extraido do arquivo oficial da marca.
+
+A geometria da v6 foi **extraida do arquivo oficial**, nao redesenhada. O ladrilho vai em
+grafite `#1E2630` e os chevrons em papel `#F7F2EC`; no Ads o ladrilho continua ember.
+
+**Use sempre os arquivos `-v6`:**
+
+- `xclick-lockup-v6.png` / `.svg` — fundo claro
+- `xclick-lockup-escuro-v6.png` / `.svg` — fundo escuro
+- `xclick-lockup-brilho-v6.png` / `.svg` — com brilho, so para tela
+- `xclick-lockup-brilho-escuro-v6.png` / `.svg` — com brilho, fundo escuro
+- `xclick-simbolo-v6.svg` — so o simbolo
+- `xclick-avatar-v6.png` — 512x512, para foto de perfil
+
+O lockup mudou de proporcao: era 400x100, agora e **365x100**, porque o ladrilho e mais
+estreito que o X aberto. Quem usar largura fixa continua certo; a altura muda um pouco.
+
+Tudo da v5 para tras fica **so como historico, e nao deve ser usado**.
